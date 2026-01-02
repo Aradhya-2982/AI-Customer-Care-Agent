@@ -1,0 +1,83 @@
+{
+    "customerId": "aradhya29",
+    "customerInfo": {
+        "name": "Aradhya Chaturvedi",
+        "email": "muditchatur29@gmail.com",
+        "phoneNumber": "+919898989898",
+        "dateOfBirth": "2003-12-08"
+    },
+    "recentOrder": {
+        "orderNumber": "TG-002545",
+        "orderDate": "2025-03-29",
+        "expectedDeliveryDate": "2025-04-10",
+        "product": {
+            "name": "Samsung Galaxy S25 Ultra",
+            "price": 1199.99,
+            "sku": "SGS25ULTRA"
+        },
+        "shippingAddress": {
+            "street": "123 Main St",
+            "apartment": "Apt 101",
+            "city": "New York",
+            "state": "NY",
+            "zipCode": "10001"
+        }
+    },
+    "orderHistory": [
+        {
+            "orderNumber": "TG-001234",
+            "orderDate": "2024-09-15",
+            "product": {
+                "name": "Apple AirPods Pro",
+                "price": 249.99,
+                "sku": "AAPLAPPDP"
+            }
+        },
+        {
+            "orderNumber": "TG-001567",
+            "orderDate": "2024-11-20",
+            "product": {
+                "name": "Sony WH-1000XM5 Headphones",
+                "price": 399.99,
+                "sku": "SNYWH1000XM5"
+            }
+        },
+        {
+            "orderNumber": "TG-002012",
+            "orderDate": "2025-01-10",
+            "product": {
+                "name": "Google Pixel 7 Pro",
+                "price": 899.99,
+                "sku": "GPLXP7PRO"
+            }
+        }
+    ],
+    "customerServiceInteractions": [
+        {
+            "interactionDate": "2024-09-20",
+            "orderNumber": "TG-001234",
+            "issue": "Defective AirPods Pro",
+            "resolution": "Replacement sent"
+        },
+        {
+            "interactionDate": "2024-12-01",
+            "orderNumber": "TG-001567",
+            "issue": "Headphones not pairing",
+            "resolution": "Instructions provided for troubleshooting"
+        },
+        {
+            "interactionDate": "2025-01-15",
+            "orderNumber": "TG-002012",
+            "issue": "Pixel 7 Pro screen protector not included",
+            "resolution": "Screen protector shipped separately"
+        }
+    ],
+    "shoppingPreferences": {
+        "preferredPaymentMethod": "Debit Card",
+        "preferredShippingMethod": "Express Shipping",
+        "favoriteProductCategories": [
+            "Smartphones",
+            "Headphones"
+        ]
+    }
+}
